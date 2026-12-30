@@ -3,6 +3,7 @@
 experiential confidence estimation, from reasoning to agents</p>
 
 <p align="center">
+<img alt="ICLR 2027" src="https://img.shields.io/badge/ICLR-2027-4b44ce.svg">
 <a href="https://arxiv.org/abs/2609.17708"><img alt="Paper" src="https://img.shields.io/badge/arXiv-2609.17708-b31b1b.svg"></a>
 <a href="https://caiqizh.github.io/xconf"><img alt="Website" src="https://img.shields.io/badge/Website-caiqizh.github.io%2Fxconf-1f6feb.svg"></a>
 </p>
@@ -63,14 +64,14 @@ The method side is fully included: `metapost_alf.py` (agent-line Reflect), `eval
 
 ## Citation
 
-Paper: [arXiv:2609.17708](https://arxiv.org/abs/2609.17708)
+Published at ICLR 2027. Paper: [arXiv:2609.17708](https://arxiv.org/abs/2609.17708)
 
 ```bibtex
-@article{zhang2026xconf,
-  title   = {Confidence Comes from Experience: Experiential Confidence Estimation from Reasoning to Agents},
-  author  = {Zhang, Caiqi and Zhu, Xiaochen and Li, Chengzu and Chen, Yulong and Kumaran, Dharshan and Collier, Nigel},
-  journal = {arXiv preprint arXiv:2609.17708},
-  year    = {2026}
+@inproceedings{zhang2027xconf,
+  title     = {Confidence Comes from Experience: Experiential Confidence Estimation from Reasoning to Agents},
+  author    = {Zhang, Caiqi and Zhu, Xiaochen and Li, Chengzu and Chen, Yulong and Kumaran, Dharshan and Collier, Nigel},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
 }
 ```
 
